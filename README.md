@@ -1,7 +1,7 @@
 <div align=center>
 <h1>Marley Reeves</h1>
-Hello! I'm a teen aspiring software engineer from Australia <br>
-I love climbing 🧗 and coding 💻
+Hey! I'm an Aussie software engineer.<br>
+I love climbing 🧗 and programming 💻
 </div>
 
 <div align=center>
