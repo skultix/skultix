@@ -1,11 +1,11 @@
 <div align=center>
 <h1>Marley Reeves</h1>
-Hey! I'm an Aussie software engineer.<br>
+Hey! I'm an Aussie software engineer at <img src="/media/logos/bovision.png" width=12px align="horizon" /> Bovision.<br>
 I love climbing 🧗 and programming 💻
 </div>
 
 <div align=center>
-    <img src="/github_skultix.png" width=60%>
+    <img src="/media/codesnip/github_skultix.png" width=60%>
 </div>
 
 <!-- Development -->
